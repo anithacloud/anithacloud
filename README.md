@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Anitha Vijayakumar 👋
 
-<!--
-**anithacloud/anithacloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- B.Tech in Information Technology
+- M.Tech in Advanced Computing
+- Transitioning into Cloud Computing
+- Learning Python, Linux, Networking and Microsoft Azure
 
-Here are some ideas to get you started:
+## Current Goal
+To build skills in cloud administration and cloud operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications (In Progress)
+- Microsoft Azure Fundamentals (AZ-900)
+
+## Learning Journey
+- Python
+- Linux
+- Networking
+- Azure
