@@ -4,16 +4,17 @@
 - B.Tech in Information Technology
 - M.Tech in Advanced Computing
 - Transitioning into Cloud Computing
-- Learning Python, Linux, Networking and Microsoft Azure
+- Learning Python, AI and Machine Learning
 
 ## Current Goal
 To build skills in cloud administration and cloud operations.
 
 ## Certifications (In Progress)
-- Microsoft Azure Fundamentals (AZ-900)
+- AI and Machine learning program From E&ICT Academy, IIT Roorkee
 
 ## Learning Journey
 - Python
-- Linux
-- Networking
-- Azure
+- AI and Machine Learning
+- Computer Vision
+- SQL
+- Data Analysis
